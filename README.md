@@ -18,6 +18,26 @@ The fixed scene renderer, scene-selection CLI and fixed scene palette lists are 
 
 ## Install
 
+Install with the [skills CLI](https://skills.sh):
+
+```sh
+npx skills add windspore/daylore
+```
+
+Choose your agent when prompted. For a global installation, use:
+
+```sh
+npx skills add windspore/daylore --skill daylore -g
+```
+
+To preview the available skill without installing it:
+
+```sh
+npx skills add windspore/daylore --list
+```
+
+### Manual installation
+
 ```sh
 git clone https://github.com/windspore/daylore.git ~/.agents/skills/daylore
 ```
