@@ -1,0 +1,9 @@
+PASS package: frontmatter shape, local links, token parity, 28 unique pending eval cases, no scene renderer
+PASS utility: arbitrary grid/color, custom polygon/matrix, determinism, masked grain, alpha, fractional-coordinate rejection
+PASS library: SVG/PNG exact grid parity, 624x888, texture bounded
+PASS library: repeat export byte identical
+PASS railway: SVG/PNG exact grid parity, 1040x520, texture bounded
+PASS railway: repeat export byte identical
+PASS reef: SVG/PNG exact grid parity, 864x672, texture bounded
+PASS reef: repeat export byte identical
+All offline checks passed. No live agent or independent visual score claimed.

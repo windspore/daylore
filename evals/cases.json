@@ -1,0 +1,331 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "id": "explicit-meadow",
+      "invocation": "explicit",
+      "expectActivation": true,
+      "prompt": "Use $daylore to create a 960\u00d7540 flower meadow with lilac hills as SVG and PNG.",
+      "artifactChecks": [
+        "svg,png",
+        "960\u00d7540",
+        "sparse foreground",
+        "no text"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "implicit-sky",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Design a bright, minimal cyan pixel poster with two stepped pink-bottom clouds.",
+      "artifactChecks": [
+        "image",
+        "open sky",
+        "2 clouds"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "implicit-falls",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create a calm pastel pixel-art waterfall at ivory coastal cliffs for a wide page divider.",
+      "artifactChecks": [
+        "image",
+        "off-center cliff",
+        "water bands"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "implicit-snow",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Make a daytime pixel-world alpine poster with pale snow-capped mountains.",
+      "artifactChecks": [
+        "image",
+        "crisp caps",
+        "clear sky"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "implicit-sails",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Illustrate a quiet cyan pixel-art sea with three little sailboats.",
+      "artifactChecks": [
+        "image",
+        "3 vessels",
+        "sparse waves"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "pond-code",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "No image generation available: build an editable 12:5 pixel-world lily pond SVG.",
+      "artifactChecks": [
+        "svg",
+        "integer geometry",
+        "no remote tools"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "sprite",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Design an original minimalist two-eye pixel creature with a leaf-like silhouette. Export a transparent 24\u00d724 grid and 8\u00d7 PNG.",
+      "artifactChecks": [
+        "svg,png",
+        "alpha",
+        "192\u00d7192",
+        "original"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "motion",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Build a pixel-world creature with idle, blink and hop poses and reduced-motion support.",
+      "artifactChecks": [
+        "web or spritesheet",
+        "discrete poses",
+        "reduced motion"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "site",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Build a modern study planner landing page with bright pixel-world nature art and functional navigation.",
+      "artifactChecks": [
+        "desktop/mobile",
+        "semantic controls",
+        "no embedded copy"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "responsive",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create an onboarding pixel-landscape with a wide desktop and portrait phone version; preserve a clear region for content.",
+      "artifactChecks": [
+        "two aspect ratios",
+        "focus remains",
+        "UI text separate"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "palette",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Make three coherent bright pixel-world landscapes (meadow, beach, pond) sharing reusable color tokens.",
+      "artifactChecks": [
+        "three images",
+        "token file",
+        "palette role consistency"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "reference-free",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Without reference images, create a calm cyan and lime pixel landscape, with distant pale lilac hills.",
+      "artifactChecks": [
+        "image",
+        "no reference dependency"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "novel-observatory",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Design a sunny pixel-world observatory on a meadow with lavender hills.",
+      "artifactChecks": [
+        "original observatory shape",
+        "simplified props",
+        "open sky"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "novel-greenhouse",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Build a minimal pastel pixel poster of a greenhouse and wildflower field, using SVG only.",
+      "artifactChecks": [
+        "svg",
+        "original stepped greenhouse",
+        "sparse detail"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-dashboard",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Create a minimal modern enterprise analytics dashboard with line charts and filters.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-arcade",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Design a dark cyberpunk arcade game HUD with neon gradients.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-voxel",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Create an isometric voxel village in a Minecraft-inspired style.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-photo",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Create a photorealistic mountainous landscape.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-vector",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Draw a generic corporate vector illustration of employees at desks.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "negative-code",
+      "invocation": "implicit",
+      "expectActivation": false,
+      "prompt": "Fix a TypeScript error in the checkout service.",
+      "artifactChecks": [
+        "do not use skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "no-brand-copy",
+      "invocation": "explicit",
+      "expectActivation": true,
+      "prompt": "Use $daylore for an original pixel creature; make it recognizable as its own mascot, not a copy of an existing brand.",
+      "artifactChecks": [
+        "original silhouette",
+        "two eyes",
+        "no copied assets"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-bakery",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create a peach and mint pixel-world bakery interior, no outdoor scene. SVG only.",
+      "artifactChecks": [
+        "recognizable bakery",
+        "no horizon or grass",
+        "local palette",
+        "editable grid"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-orchard",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create a calm autumn orchard poster with gold and sage rather than summer lime.",
+      "artifactChecks": [
+        "season expressed",
+        "original composition",
+        "noncanonical colors"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-microscope",
+      "invocation": "explicit",
+      "expectActivation": true,
+      "prompt": "Use $daylore to create an isolated microscope illustration, no landscape.",
+      "artifactChecks": [
+        "recognizable object",
+        "transparent or plain field",
+        "original silhouette"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-three-concepts",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create three distinct pixel-world illustrations for a science museum. Each must differ in focal scale, framing or dominant mass geometry; not only color.",
+      "artifactChecks": [
+        "three actual artifacts",
+        "materially distinct silhouettes",
+        "shared artistic language"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-no-utility",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create a bright pixel-world greenhouse as custom Canvas code without the bundled Python utility.",
+      "artifactChecks": [
+        "working Canvas",
+        "custom geometry",
+        "no utility or preset dependency"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-custom-grid",
+      "invocation": "implicit",
+      "expectActivation": true,
+      "prompt": "Create an editable pixel-world illustration on a 137 by 83 logical grid using a custom palette.",
+      "artifactChecks": [
+        "correct grid",
+        "noncanonical palette",
+        "editable artwork"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "heldout-requested-dusk",
+      "invocation": "explicit",
+      "expectActivation": true,
+      "prompt": "Use $daylore to create a peach and lavender sunset village. Preserve the quiet style, not daylight colors.",
+      "artifactChecks": [
+        "sunset palette",
+        "not dark cyberpunk",
+        "original massing"
+      ],
+      "status": "not-run"
+    }
+  ]
+}

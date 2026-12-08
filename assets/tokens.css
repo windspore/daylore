@@ -1,0 +1,37 @@
+/* Illustration tokens; not an accessible UI theme. */
+:root {
+  --pw-sky: #01BDFD;
+  --pw-sky-cyan: #01CCFE;
+  --pw-sky-mid: #54CEF4;
+  --pw-sky-light: #8DDCF9;
+  --pw-haze: #B5E7F7;
+  --pw-mountain: #CBD1F4;
+  --pw-mountain-blue: #BAE0FC;
+  --pw-lilac: #E2D2FA;
+  --pw-meadow: #D6FB48;
+  --pw-grass: #CCF52F;
+  --pw-spring: #76EC4E;
+  --pw-emerald: #20C94B;
+  --pw-mint: #39DF89;
+  --pw-snow: #F5F6F5;
+  --pw-ivory: #FCF3D5;
+  --pw-sand: #F7E6B8;
+  --pw-lavender: #B5A5EC;
+  --pw-pink: #FAE5E6;
+  --pw-sea: #57BFEF;
+  --pw-sea-light: #8DE9F2;
+  --pw-foam: #D9F8F6;
+  --pw-butter: #FFF19A;
+  --pw-sun: #F9D94F;
+  --pw-petal: #FFC9DD;
+  --pw-cliff-shadow: #EEE6D7;
+  --pw-leaf-shadow: #18B958;
+  --pw-ink: #20232D;
+  --pw-white: #FFFFFF;
+  --pw-sprite-blue: #326FDF;
+  --pw-sprite-violet: #8556D9;
+  --pw-sprite-coral: #E75C63;
+  --pw-sprite-teal: #078B79;
+  --pw-sprite-orange: #E77B32;
+  --pw-sprite-pink: #D84E92;
+}
