@@ -22,7 +22,7 @@ The fixed scene renderer, scene-selection CLI and fixed scene palette lists are 
 git clone https://github.com/windspore/daylore.git ~/.agents/skills/daylore
 ```
 
-The repository is private; authenticate with an authorized GitHub account. Alternatively, use the local copy instructions below.
+Alternatively, use the local copy instructions below.
 
 Extract the archive and keep the directory named `daylore`. For Codex, use a user-level skill directory (`~/.agents/skills`) or a repository-level `.agents/skills` directory as described in [Codex skills documentation](https://developers.openai.com/codex/skills). Replace an existing version intentionally rather than merging old files:
 
@@ -64,4 +64,4 @@ Run `python3 scripts/validate.py` for offline package checks. Add `--rebuild` to
 
 ## License
 
-License is not yet authorized; see [licensing decision](LICENSING.md). MIT is recommended for owner-authorized original material. Do not publish or redistribute as an open-source release until a license is selected. No public release or licensing grant is implied by the repository.
+Daylore is licensed under the [MIT License](LICENSE). See [licensing notes](LICENSING.md) for third-party attribution.

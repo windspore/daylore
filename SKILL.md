@@ -1,6 +1,7 @@
 ---
 name: daylore
 description: Art-direct and create original bright, peaceful pixel-world illustrations, stepped landscapes, expressive pixel creatures, decorative brand artwork and modern interfaces with pixel-world storytelling. Use when the user requests this specific colorful, sparse, poster-like pixel aesthetic or explicitly invokes the skill. Do not activate for ordinary UI design, generic pixel art, dark arcade art, voxel art or photorealism without a request for this visual language.
+license: MIT
 metadata:
   version: '0.2.0'
 ---
